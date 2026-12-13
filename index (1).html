@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio showcasing skills, projects and ways to connect.">
+  <title>My Portfolio | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home"><span>✦</span> PORTFOLIO</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro">Hello, I'm</p>
+        <h1>Your Name<span class="purple-dot">.</span></h1>
+        <h2>Computer Science Student <span class="gradient-text">&amp; Aspiring Developer</span></h2>
+        <p class="hero-description">I enjoy turning ideas into clean, useful and engaging digital experiences. Welcome to my little corner of the internet.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span>✦ Curious mind</span><span>✦ Creative builder</span><span>✦ Lifelong learner</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative purple glowing planet illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="planet"><span>✦</span></div>
+        <div class="floating-card card-top">✧ &nbsp; BUILD. LEARN. CREATE.</div>
+        <div class="floating-card card-bottom"><span class="mini-dot"></span> Always exploring new ideas</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little about <span class="gradient-text">myself</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-mark">✦</div>
+        <div>
+          <p class="about-lead">I’m a student passionate about technology, design and solving problems through code.</p>
+          <p class="muted">I’m currently building my skills in web development and exploring how ideas can become practical projects. I love learning by doing, experimenting with new tools and improving a little with every project.</p>
+          <div class="quick-facts">
+            <div><strong>01</strong><span>Keep learning</span></div>
+            <div><strong>02</strong><span>Build with purpose</span></div>
+            <div><strong>03</strong><span>Think creatively</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">02 / WHAT I DO</p>
+        <h2>My <span class="gradient-text">skills</span></h2>
+        <p class="muted">Technologies and tools I’m learning and working with.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Frontend</h3><p>HTML · CSS · JavaScript</p></article>
+        <article class="skill-card"><span class="skill-icon">⚙</span><h3>Programming</h3><p>Java · Python · C</p></article>
+        <article class="skill-card"><span class="skill-icon">▤</span><h3>Tools</h3><p>VS Code · Git · GitHub</p></article>
+        <article class="skill-card"><span class="skill-icon">✧</span><h3>Creative skills</h3><p>Problem solving · UI ideas · Teamwork</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Featured <span class="gradient-text">projects</span></h2>
+        <p class="muted">A few ideas and projects from my learning journey.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-one"><span>♻</span><small>PROJECT / 01</small></div>
+          <div class="project-content"><p class="project-type">WEB DEVELOPMENT</p><h3>E-Waste Management System</h3><p class="muted">A project concept focused on helping people understand and manage electronic waste responsibly.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-two"><span>☁</span><small>PROJECT / 02</small></div>
+          <div class="project-content"><p class="project-type">FRONTEND PRACTICE</p><h3>WeatherNow</h3><p class="muted">A weather dashboard concept designed to present local weather information in a clear way.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-three"><span>✦</span><small>PROJECT / 03</small></div>
+          <div class="project-content"><p class="project-type">PERSONAL WEBSITE</p><h3>Galaxy Portfolio</h3><p class="muted">This portfolio website, created with a dark space-inspired look and interactive star effects.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">04 / GET IN TOUCH</p>
+        <h2>Have an idea?<br><span class="gradient-text">Let’s talk.</span></h2>
+        <p class="muted">I’m always happy to connect, learn and discuss creative ideas.</p>
+        <a class="button primary" href="mailto:yourmail@example.com">Send me an email ↗</a>
+        <p class="email-note">Replace <strong>yourmail@example.com</strong> with your email address.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span>✦</span> PORTFOLIO</a><p>Designed with curiosity &amp; a little stardust. <span>✦</span> 2026</p></footer>
+</body>
+</html>
